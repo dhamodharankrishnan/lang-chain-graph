@@ -1,0 +1,35 @@
+project_id: playground-s-11-43da4d31
+region: us-east1
+
+sqladmin:
+  service: sqladmin.googleapis.com
+  disable_on_destroy: false
+
+postgres:
+  name: ps-pg-sandbox
+  database_version: POSTGRES_16
+  region: us-east1
+  deletion_protection: false
+  edition: ENTERPRISE
+  tier: db-custom-2-8192
+  availability_type: ZONAL
+  disk_size: 20
+  disk_type: PD_SSD
+  database_name: appdb
+  user_name: pguser
+  user_password: 
+  table:
+    name: fruit_inventory
+    columns:
+      - name: fruit_id
+        type: SERIAL PRIMARY KEY
+      - name: fruit_name
+        type: VARCHAR(255) NOT NULL
+      - name: variety
+        type: VARCHAR(255)
+      - name: quantity_in_stock
+        type: INTEGER
+      - name: price_per_unit
+        type: NUMERIC(10, 2)
+      - name: organic
+        type: BOOLEAN

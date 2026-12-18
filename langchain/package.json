@@ -1,0 +1,15 @@
+{
+  "name": "langchain-cloud-sql-pg",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "load:sql": "node load-docs-using-sql.ts",
+    "load:table": "node load-docs-using-table-name.ts"
+  },
+  "dependencies": {
+    "@langchain/google-cloud-sql-pg": "latest",
+    "dotenv": "latest",
+    "pg": "^8.23.1"
+  }
+}

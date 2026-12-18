@@ -1,0 +1,18 @@
+{
+  "name": "lang-graph",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "state-graph.ts",
+  "scripts": {
+    "start": "node state-graph.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@langchain/anthropic": "^1.6.9",
+    "@langchain/core": "^1.5.4",
+    "@langchain/langgraph": "^1.8.0",
+    "langchain": "^1.6.11",
+    "zod": "^4.6.7"
+  }
+}
